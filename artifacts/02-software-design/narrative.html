@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Design and Engineering | Matthew Willhite</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #121826;
+            color: #f1f5f9;
+            margin: 0;
+            line-height: 1.8;
+        }
+        header {
+            background: #1e293b;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: #1e293b;
+            border-radius: 10px;
+        }
+        h1, h2 { color: #38bdf8; }
+        h2 {
+            margin-top: 30px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 8px;
+        }
+        a { color: #7dd3fc; }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+        @media (max-width: 960px) {
+            main { margin: 20px; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Software Design and Engineering</h1>
+        <p>Matthew Willhite | CS 499 Capstone</p>
+        <a href="../../index.html">Return to Portfolio</a>
+    </header>
+    <main>
+        <p><a href="Software-Design-Narrative.docx" download>Download Original Narrative (.docx)</a></p>
+        <p>Matthew Willhite</p>
+<p>Professor Joseph Conlan</p>
+<p>CS-499</p>
+<p>November 15, 2026</p>
+<p>CS 499 Milestone Two: Enhancement Narrative</p>
+<h2>Artifact Description</h2>
+<p>I originally made this inventory app in CS 360 back in October 2026. It was built in Android Studio using Java and SQLite and had the basic features needed to manage inventory, including logging in, adding products, searching for items, and updating stock. For this enhancement, I used that same app and worked on adding barcode scanning and batch updates to make tracking salon inventory less time-consuming.</p>
+<h2>Justification for Inclusion</h2>
+<p>I chose this application because I already had a working program that I could improve rather than starting over. One of the biggest limitations of the original version was how much manual work was involved in updating inventory. I wanted to make it easier to scan products and update several items without having to go through the same process over and over.</p>
+<p>I added barcode scanning so users can find products more quickly and enter new products when a barcode is not already in the database. I also created a batch update feature that allows multiple inventory changes to be reviewed before they are saved. I had to make changes to the database code as well to prevent stock from going below zero and make sure a failed update would not leave some quantities changed while others stayed the same. I think these changes show more of my programming and database skills than the original application did.</p>
+<h2>Course Outcomes</h2>
+<p>In Module One, I planned to address course outcomes 1, 4, and 5. I made progress toward those outcomes by focusing on how someone would use the application, working with Android Studio and other development tools, and improving how the application handles inventory data.</p>
+<p>The biggest improvement related to data integrity was making sure the batch updates worked together. If one change could not be completed, the application needed to reject the batch instead of saving only part of it. I still plan to use my other enhancements to demonstrate additional course outcomes, so I do not have any major changes to my original plan.</p>
+<h2>Reflection</h2>
+<p>I ran into a few problems while working on the barcode scanner. I was able to get it scanning, but then I had to figure out what happened after a barcode was read. The app needed to find the right item in the database or let the user add it if it wasn&#39;t there. I also had an issue where a new product wouldn&#39;t show up in the inventory list right away, so I had to go back through the code and fix how the list was being updated.</p>
+<p>The batch updates also took some troubleshooting. I had to test what happened when the same product was added more than once, when someone tried to remove more stock than was available, and when changes were canceled. Some things worked during one test and then needed adjustments when I tried a different situation. Working through those problems reminded me that just because a feature works once does not mean it is finished. I learned a lot more about modifying an existing application and making sure new features work with what is already there.</p>
+    </main>
+    <footer>
+        Matthew Willhite | Computer Science ePortfolio
+    </footer>
+</body>
+</html>

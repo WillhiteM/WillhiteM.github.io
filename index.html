@@ -1,105 +1,306 @@
-
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matthew Willhite's Computer Science ePortfolio showcasing software engineering, algorithms, database development, and technical problem-solving.">
     <title>Matthew Willhite | Computer Science ePortfolio</title>
     <style>
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
         body {
             font-family: Arial, sans-serif;
-            background-color: #121826;
+            background: #121826;
             color: #f1f5f9;
             margin: 0;
-            line-height: 1.6;
+            line-height: 1.7;
         }
+
         header {
-            background-color: #1e293b;
+            background: #1e293b;
             text-align: center;
-            padding: 60px 20px;
+            padding: 55px 20px;
+            border-bottom: 1px solid #334155;
         }
+
+        header h1 {
+            font-size: 2.6rem;
+            margin: 0 0 10px;
+        }
+
+        header p { margin: 5px 0; }
+
+        h1, h2, h3 { color: #38bdf8; }
+
+        nav {
+            background: #172033;
+            padding: 16px 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav a {
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: bold;
+        }
+
+        a { color: #7dd3fc; }
+
+        a:hover { color: #e0f2fe; }
+
         main {
-            max-width: 900px;
-            margin: 40px auto;
+            max-width: 1100px;
+            margin: 35px auto;
             padding: 0 20px;
         }
+
         section {
-            background-color: #1e293b;
+            background: #1e293b;
+            border: 1px solid #334155;
             border-radius: 10px;
-            padding: 25px;
-            margin-bottom: 20px;
+            padding: 28px;
+            margin-bottom: 24px;
+            scroll-margin-top: 20px;
         }
-        h1, h2 {
-            color: #38bdf8;
+
+        section h2 {
+            margin-top: 0;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 12px;
         }
-        a {
-            color: #7dd3fc;
+
+        .subtitle { color: #cbd5e1; }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 20px 0;
         }
+
+        .tag {
+            background: #172033;
+            border: 1px solid #475569;
+            color: #bae6fd;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0c4a6e;
+            color: #f1f5f9;
+            border: 1px solid #0284c7;
+            border-radius: 6px;
+            padding: 10px 16px;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .button:hover { background: #075985; }
+
+        .secondary {
+            background: #172033;
+            border-color: #475569;
+        }
+
+        .pending {
+            color: #94a3b8;
+            font-style: italic;
+        }
+
         footer {
             text-align: center;
-            padding: 25px;
+            padding: 30px 20px;
             color: #94a3b8;
+            border-top: 1px solid #334155;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 20px; }
+            nav { gap: 12px; }
+            .links { flex-direction: column; }
+            .button { text-align: center; }
         }
     </style>
 </head>
 <body>
+
     <header>
         <h1>Matthew Willhite</h1>
-        <p>Computer Science | Software Engineering</p>
+        <p class="subtitle">Computer Science | Software Engineering</p>
         <p>Southern New Hampshire University</p>
+        <p class="subtitle">CS 499 Professional ePortfolio</p>
     </header>
 
+    <nav aria-label="Portfolio navigation">
+        <a href="#self-assessment">Self-Assessment</a>
+        <a href="#capstone">Capstone</a>
+        <a href="#code-review">Code Review</a>
+        <a href="#original">Original Artifact</a>
+        <a href="#software-design">Software Design</a>
+        <a href="#algorithms">Algorithms</a>
+        <a href="#databases">Databases</a>
+    </nav>
+
     <main>
-        <section>
-            <h2>About Me</h2>
+
+        <section id="self-assessment">
+            <h2>Professional Self-Assessment</h2>
             <p>
-                I am a Computer Science student at Southern
-                New Hampshire University, concentrating in
-                Software Engineering. I also serve on active
-                duty in the U.S. Army, where I have gained
-                experience in networking and troubleshooting
-                technical systems.
+                I am a Computer Science student at Southern New
+                Hampshire University with a concentration in Software
+                Engineering. I also serve on active duty in the U.S.
+                Army, where I have gained professional experience in
+                networking, technical troubleshooting, and leadership.
+            </p>
+            <p class="pending">
+                Full professional self-assessment coming soon.
             </p>
         </section>
 
-        <section>
+        <section id="capstone">
             <h2>CS 499 Capstone Project</h2>
+            <h3>Android Inventory Management Application</h3>
             <p>
-                My capstone focuses on enhancing an Android
-                inventory management application originally
-                developed in CS 360. The goal is to create
-                a practical inventory system for a small
-                hairdressing business.
+                My capstone focuses on enhancing an Android inventory
+                management application originally developed in CS 360.
+                The goal is to create a practical inventory management
+                system for a small hairdressing business.
             </p>
+            <p>
+                The project demonstrates the progression of an existing
+                application through three enhancement categories:
+                software design and engineering, algorithms and data
+                structures, and databases.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Java</span>
+                <span class="tag">Android Studio</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">XML</span>
+                <span class="tag">JUnit</span>
+                <span class="tag">Gradle</span>
+                <span class="tag">Git</span>
+            </div>
         </section>
 
-        <section>
-            <h2>Planned Enhancements</h2>
+        <section id="code-review">
+            <h2>Code Review</h2>
+            <p>
+                The code review examines the original inventory
+                application, identifies areas for improvement, and
+                explains the planned enhancements across the three
+                capstone categories.
+            </p>
+            <p class="pending">Code review video coming soon.</p>
+        </section>
+
+        <section id="original">
+            <h2>Original Artifact</h2>
+            <p class="subtitle">CS 360: Mobile Architecture and Programming</p>
+            <p>
+                The original Android application was developed in
+                October 2026 using Java and SQLite. It provided the
+                foundation for all three capstone enhancements.
+            </p>
             <ul>
-                <li>Software Engineering: Barcode scanning
-                    and batch inventory management</li>
-                <li>Algorithms and Data Structures:
-                    Inventory usage and reorder recommendations</li>
-                <li>Databases: Expanded SQLite database
-                    and inventory transaction history</li>
+                <li>User account creation and login</li>
+                <li>Inventory item creation and management</li>
+                <li>Inventory search and stock updates</li>
+                <li>SQLite database integration</li>
             </ul>
+            <div class="links">
+                <a class="button" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/01-original/MattWillhite_Project3_InventoryApp">View Original Source Code</a>
+            </div>
         </section>
 
-        <section>
-            <h2>Project Portfolio</h2>
+        <section id="software-design">
+            <h2>Enhancement One: Software Design and Engineering</h2>
+            <p class="subtitle">CS 499 Milestone Two | November 15, 2026</p>
             <p>
-                Original and enhanced code, project narratives,
-                and a code review will be added as the
-                capstone progresses.
+                This enhancement improves inventory management
+                workflows by reducing manual data entry and allowing
+                multiple inventory changes to be processed together.
             </p>
-            <a href="https://github.com/WillhiteM">
-                View My GitHub Profile
-            </a>
+            <ul>
+                <li>Barcode scanning and product lookup</li>
+                <li>Batch inventory updates</li>
+                <li>Input validation and stock quantity safeguards</li>
+                <li>Database transactions to prevent partial updates</li>
+                <li>Functional testing and troubleshooting</li>
+            </ul>
+            <div class="links">
+                <a class="button" href="artifacts/02-software-design/narrative.html">Read Enhancement Narrative</a>
+                <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/02-software-design/MattWillhite_Project3_InventoryApp">Original Code</a>
+                <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/02-software-design/CS499_Milestone_Two_InventoryApp">Enhanced Code</a>
+                <a class="button secondary" href="artifacts/02-software-design/Software-Design-Narrative.docx" download>Download Narrative</a>
+            </div>
         </section>
+
+        <section id="algorithms">
+            <h2>Enhancement Two: Algorithms and Data Structures</h2>
+            <p class="subtitle">CS 499 Milestone Three | November 22, 2026</p>
+            <p>
+                This enhancement uses historical inventory transactions
+                to calculate product usage and generate restock
+                recommendations that support purchasing decisions.
+            </p>
+            <ul>
+                <li>30-day inventory usage analysis</li>
+                <li>HashMap-based product usage tracking</li>
+                <li>ArrayList sorting and recommendation prioritization</li>
+                <li>Dynamic reorder points and safety stock calculations</li>
+                <li>Configurable supply-run intervals</li>
+                <li>Ten successful JUnit tests</li>
+            </ul>
+            <div class="links">
+                <a class="button" href="artifacts/03-algorithms/narrative.html">Read Enhancement Narrative</a>
+                <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/03-algorithms/Original_Code">Original Code</a>
+                <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/03-algorithms/Enhanced_Code">Enhanced Code</a>
+                <a class="button secondary" href="artifacts/03-algorithms/Algorithms-Narrative.docx" download>Download Narrative</a>
+            </div>
+        </section>
+
+        <section id="databases">
+            <h2>Enhancement Three: Databases</h2>
+            <p>
+                This enhancement focuses on database organization,
+                inventory transaction history, data integrity, and
+                application security.
+            </p>
+            <p class="pending">
+                Database enhancement artifacts and narrative coming soon.
+            </p>
+        </section>
+
     </main>
 
     <footer>
-        <p>Matthew Willhite | CS 499 ePortfolio</p>
+        <p>Matthew Willhite | CS 499 Professional ePortfolio</p>
+        <p>
+            <a href="https://github.com/WillhiteM">GitHub Profile</a>
+            |
+            <a href="https://github.com/WillhiteM/WillhiteM.github.io">Portfolio Repository</a>
+        </p>
+        <p>2026 | Southern New Hampshire University</p>
     </footer>
+
 </body>
 </html>

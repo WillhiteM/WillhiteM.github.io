@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithms and Data Structures | Matthew Willhite</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #121826;
+            color: #f1f5f9;
+            margin: 0;
+            line-height: 1.8;
+        }
+        header {
+            background: #1e293b;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: #1e293b;
+            border-radius: 10px;
+        }
+        h1, h2 { color: #38bdf8; }
+        h2 {
+            margin-top: 30px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 8px;
+        }
+        a { color: #7dd3fc; }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+        @media (max-width: 960px) {
+            main { margin: 20px; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Algorithms and Data Structures</h1>
+        <p>Matthew Willhite | CS 499 Capstone</p>
+        <a href="../../index.html">Return to Portfolio</a>
+    </header>
+    <main>
+        <p><a href="Algorithms-Narrative.docx" download>Download Original Narrative (.docx)</a></p>
+        <p>Matthew Willhite</p>
+<p>Professor Joseph Conlan</p>
+<p>CS-499</p>
+<p>November 22, 2026</p>
+<p>CS 499 Milestone Three: Algorithms and Data Structures Enhancement Narrative</p>
+<h2>Artifact Description</h2>
+<p>I originally created this inventory app in CS 360 in October 2026 using Java, SQLite, and Android Studio. The original version allowed users to create an account, log in, add and search for inventory items, and update stock quantities. I decided to continue working on this app in CS 499 because I wanted to make it more useful for a small salon instead of just having a basic inventory tracker.</p>
+<p>This second enhancement focuses on helping the user decide what needs to be purchased instead of only showing what is currently in stock.</p>
+<h2>Justification for Inclusion</h2>
+<p>I chose this app because it gave me a chance to apply algorithms and data structures to a problem that someone would deal with. My wife runs a hairdressing business, and products are not all used at the same rate. A fixed low-stock number can be helpful, but it does not tell you whether an item is likely to run out before the next trip to buy supplies.</p>
+<p>For this enhancement, I added a feature that helps the user figure out which products need to be restocked. Instead of only checking how many items are left, the app looks at how much of each product has been used over the last 30 days. I used a HashMap to keep track of those amounts and calculate how much is being used each day. From there, the app uses the number of days until the next supply run and an extra safety stock amount to figure out when something needs to be reordered.</p>
+<p>I also used an ArrayList to organize the products that need attention. Items that are completely out of stock show up first, followed by products that are getting close to running out. I added a separate screen where the user can change the supply run and safety stock numbers to see how that affects the recommendations. The screen also shows how much is left, how quickly each product is being used, and how many should be purchased. I think this makes the app more practical because it gives the user a better idea of what they need to buy instead of having to figure it out themselves.</p>
+<h2>Course Outcomes</h2>
+<p>In Module One, I planned for this enhancement to address Course Outcomes 3 and 4, and I believe the work made progress toward both. For Outcome 3, I designed an algorithm that uses transaction history to estimate inventory needs. Using a HashMap made it easier to match each inventory item to its usage total, while the ArrayList allowed me to build and sort the recommendations. I also had to think through cases where a product had no recorded usage or was already out of stock.</p>
+<p>For Outcome 4, I used Java, SQLite, Android Studio, and JUnit to build and test the new feature. Since I was working with an app I had already created, I had to make sure the new code worked with what was already there. This included adding the calculations, pulling information from the database, and creating a screen to display the recommendations. I don&#39;t think I need to change my original plan for the course outcomes. I still plan to use this application for my remaining enhancement, which will focus more on how the database stores and manages information.</p>
+<h2>Reflection</h2>
+<p>One thing I learned from this enhancement was that getting a formula to work is only part of building a useful feature. I had to decide how the app should behave when there was no usage history, when a product had zero stock, and when the user changed the supply-run and safety-stock values. During testing, I found a problem where the recommended purchase quantities were showing zero even when products needed to be restocked. I went back through the calculation method, corrected it, and tested the results again.</p>
+<p>I also learned how to make the calculations easier to test without having to run the entire app every time. I created 10 JUnit tests to check things like daily usage, reorder points, how long the current stock should last, and how much needs to be purchased. All 10 tests passed. I also tested the feature in the emulator by changing the supply run and safety stock values to make sure the results updated correctly. Even though the tests don&#39;t cover everything in the app, they helped me catch problems and make sure the calculations were working the way I intended.</p>
+<p>There are still limitations I would want to improve later. Right now, the app treats any stock removal as usage, even if the removal was a manual correction. It also uses the same supply-run and safety-stock settings for every product. Even with those limitations, this enhancement helped me understand how to use data structures and calculations together to solve a practical problem. Instead of just storing inventory data, the app can now use that data to help someone make a decision.</p>
+    </main>
+    <footer>
+        Matthew Willhite | Computer Science ePortfolio
+    </footer>
+</body>
+</html>
