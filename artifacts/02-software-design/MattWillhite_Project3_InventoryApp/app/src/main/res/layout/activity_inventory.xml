@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Screen title and Settings navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Balances the Settings button so the title remains centered -->
+        <Space
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:id="@+id/textInventoryTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Inventory"
+            android:textColor="@color/black"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:id="@+id/settingsContainer"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center"
+                android:contentDescription="Open notification settings"
+                android:src="@drawable/ic_settings"
+                app:tint="@color/black" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Inventory search field -->
+    <EditText
+        android:id="@+id/editSearchInventory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="@color/inventoryBlue"
+        android:drawableStart="@drawable/ic_search"
+        android:drawablePadding="8dp"
+        android:hint="Search inventory..."
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:padding="10dp" />
+
+    <!-- Inventory filter controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="4dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonAll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="0.75"
+            android:backgroundTint="@color/inventoryBlue"
+            android:minHeight="48dp"
+            android:text="All"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/buttonLowStock"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/inventoryGray"
+            android:minHeight="48dp"
+            android:text="Low Stock"
+            android:textColor="@color/black" />
+
+        <Button
+            android:id="@+id/buttonOutOfStock"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1.25"
+            android:backgroundTint="@color/inventoryGray"
+            android:minHeight="48dp"
+            android:text="Out of Stock"
+            android:textColor="@color/black" />
+
+    </LinearLayout>
+
+    <!-- Inventory data grid -->
+    <TableLayout
+        android:id="@+id/tableInventory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:stretchColumns="0">
+
+        <!-- Table header -->
+        <TableRow>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/table_border"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Item"
+                android:textColor="@color/black"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/table_border"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Qty"
+                android:textColor="@color/black"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="70dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/table_border"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Delete"
+                android:textColor="@color/black"
+                android:textStyle="bold" />
+
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Opens the separate Add Item screen -->
+    <Button
+        android:id="@+id/buttonAddItem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/inventoryBlue"
+        android:drawableStart="@drawable/ic_add"
+        android:drawablePadding="8dp"
+        android:minHeight="48dp"
+        android:text="Add Item"
+        android:textAllCaps="false"
+        android:textColor="@color/white" />
+
+</LinearLayout>
