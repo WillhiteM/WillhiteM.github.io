@@ -1,54 +1,136 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Software Design and Engineering | Matthew Willhite</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #121826;
-            color: #f1f5f9;
-            margin: 0;
-            line-height: 1.8;
-        }
-        header {
-            background: #1e293b;
-            text-align: center;
-            padding: 40px 20px;
-        }
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #121826;
+        color: #f1f5f9;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+    }
+
+    header {
+        background: #1e293b;
+        text-align: center;
+        padding: 40px 20px;
+        border-bottom: 1px solid #334155;
+    }
+
+    header p, header > div {
+        margin: 5px 0;
+        color: #cbd5e1;
+    }
+
+    h1, h2 {
+        color: #38bdf8;
+    }
+
+    h1 {
+        margin: 0 0 10px;
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        margin-top: 32px;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 10px;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 28px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 10px;
+    }
+
+    article {
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        color: #7dd3fc;
+    }
+
+    p {
+        margin: 0 0 16px;
+    }
+
+    .meta {
+        color: #cbd5e1;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 20px 0;
+    }
+
+    .button, .portfolio-button {
+        display: inline-block;
+        background: #0c4a6e;
+        color: #f1f5f9;
+        border: 1px solid #0284c7;
+        border-radius: 6px;
+        padding: 10px 16px;
+        margin: 5px 0;
+        text-decoration: none;
+        font-size: 0.9rem;
+    }
+
+    .button:hover, .portfolio-button:hover {
+        background: #075985;
+    }
+
+    a:focus-visible {
+        outline: 2px solid #f1f5f9;
+        outline-offset: 3px;
+    }
+
+    footer {
+        text-align: center;
+        color: #94a3b8;
+        padding: 30px 20px;
+        border-top: 1px solid #334155;
+    }
+
+    @media (max-width: 1040px) {
         main {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 30px;
-            background: #1e293b;
-            border-radius: 10px;
+            margin: 20px;
         }
-        h1, h2 { color: #38bdf8; }
-        h2 {
-            margin-top: 30px;
-            border-bottom: 1px solid #334155;
-            padding-bottom: 8px;
+    }
+
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 1.7rem;
         }
-        a { color: #7dd3fc; }
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #94a3b8;
+
+        main {
+            padding: 20px;
         }
-        @media (max-width: 960px) {
-            main { margin: 20px; padding: 20px; }
-        }
-    </style>
+    }
+</style>
 </head>
 <body>
     <header>
         <h1>Software Design and Engineering</h1>
         <p>Matthew Willhite | CS 499 Capstone</p>
-        <a href="../../index.html">Return to Portfolio</a>
+
+    <div><a class="portfolio-button" href="../../index.html#software-design">Back to Portfolio</a></div>
     </header>
     <main>
-        <p><a href="Software-Design-Narrative.docx" download>Download Original Narrative (.docx)</a></p>
+        <p><a class="portfolio-button" href="Software-Design-Narrative.docx" download>Download Narrative</a></p>
         <p>Matthew Willhite</p>
 <p>Professor Joseph Conlan</p>
 <p>CS-499</p>

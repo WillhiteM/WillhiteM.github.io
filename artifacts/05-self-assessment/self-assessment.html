@@ -5,33 +5,134 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Professional Self-Assessment | Matthew Willhite</title>
     <style>
-        * { box-sizing: border-box; }
-        body { margin: 0; background: #121826; color: #f1f5f9; font-family: Arial, sans-serif; line-height: 1.7; }
-        header { background: #1e293b; text-align: center; padding: 40px 20px; border-bottom: 1px solid #334155; }
-        h1, h2 { color: #38bdf8; }
-        h1 { margin: 0 0 10px; font-size: 2.2rem; }
-        h2 { margin-top: 32px; border-bottom: 1px solid #334155; padding-bottom: 10px; }
-        header p { margin: 5px 0; color: #cbd5e1; }
-        main { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
-        article { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 28px; }
-        a { color: #7dd3fc; }
-        .links { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
-        .button { display: inline-block; background: #0c4a6e; color: #f1f5f9; border: 1px solid #0284c7; border-radius: 6px; padding: 10px 16px; text-decoration: none; font-size: .9rem; }
-        .button:hover { background: #075985; }
-        footer { text-align: center; color: #94a3b8; padding: 30px 20px; border-top: 1px solid #334155; }
-        @media (max-width: 600px) { h1 { font-size: 1.7rem; } article { padding: 20px; } }
-    </style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #121826;
+        color: #f1f5f9;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+    }
+
+    header {
+        background: #1e293b;
+        text-align: center;
+        padding: 40px 20px;
+        border-bottom: 1px solid #334155;
+    }
+
+    header p, header > div {
+        margin: 5px 0;
+        color: #cbd5e1;
+    }
+
+    h1, h2 {
+        color: #38bdf8;
+    }
+
+    h1 {
+        margin: 0 0 10px;
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        margin-top: 32px;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 10px;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 28px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 10px;
+    }
+
+    article {
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        color: #7dd3fc;
+    }
+
+    p {
+        margin: 0 0 16px;
+    }
+
+    .meta {
+        color: #cbd5e1;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 20px 0;
+    }
+
+    .button, .portfolio-button {
+        display: inline-block;
+        background: #0c4a6e;
+        color: #f1f5f9;
+        border: 1px solid #0284c7;
+        border-radius: 6px;
+        padding: 10px 16px;
+        margin: 5px 0;
+        text-decoration: none;
+        font-size: 0.9rem;
+    }
+
+    .button:hover, .portfolio-button:hover {
+        background: #075985;
+    }
+
+    a:focus-visible {
+        outline: 2px solid #f1f5f9;
+        outline-offset: 3px;
+    }
+
+    footer {
+        text-align: center;
+        color: #94a3b8;
+        padding: 30px 20px;
+        border-top: 1px solid #334155;
+    }
+
+    @media (max-width: 1040px) {
+        main {
+            margin: 20px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 1.7rem;
+        }
+
+        main {
+            padding: 20px;
+        }
+    }
+</style>
 </head>
 <body>
     <header>
         <h1>CS 499 Professional Self-Assessment</h1>
         <p>Matthew Willhite | Southern New Hampshire University</p>
         <p>Professor Joseph Conlan | CS-499 | December 5, 2026</p>
+    <div><a class="portfolio-button" href="../../index.html#self-assessment">Back to Portfolio</a></div>
     </header>
     <main>
         <nav class="links" aria-label="Document navigation">
-            <a class="button" href="../../index.html#self-assessment">Back to Portfolio</a>
-            <a class="button" href="CS499_Professional_Self_Assessment_Willhite.docx" download>Download Self-Assessment</a>
+
+            <a class="portfolio-button" href="CS499_Professional_Self_Assessment_Willhite.docx" download>Download Self-Assessment</a>
         </nav>
         <article>
         <p>I chose to study computer science because I wanted to expand on the technical experience I already had from the Army. Most of my work involved configuring network equipment and troubleshooting connectivity issues. Software development was something I was interested in but had limited experience with before starting at SNHU.</p>
@@ -67,7 +168,7 @@
         <p>I decided to pursue network engineering because it is what I enjoy doing and where most of my professional experience is. Rather than starting over in software engineering, I want to combine what I learned in college with the networking experience I already have. My plan is to earn my Security+, CCNA, and eventually my CCNP certifications while finding ways to incorporate programming into my work as a network engineer. I am excited about the career opportunities this degree could open up and being able to use my education and experience to provide for my family.</p>
         <p>One thing I am looking forward to after graduation is having more time to work on personal projects. I have been wanting to build out my home network and use my Raspberry Pi to experiment with hosting my own services and personal cloud storage. I will finally have more time to explore some of the things that interest me without having to worry about completing assignments every week.</p>
         </article>
-        <div class="links"><a class="button" href="../../index.html#self-assessment">Back to Portfolio</a></div>
+
     </main>
     <footer>Matthew Willhite | CS 499 Professional ePortfolio | 2026</footer>
 </body>
