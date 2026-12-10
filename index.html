@@ -1,10 +1,12 @@
-﻿<!DOCTYPE html>
+﻿
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Matthew Willhite's Computer Science ePortfolio showcasing software engineering, algorithms, database development, and technical problem-solving.">
     <title>Matthew Willhite | Computer Science ePortfolio</title>
+
     <style>
         * { box-sizing: border-box; }
 
@@ -139,6 +141,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <header>
@@ -209,22 +212,25 @@
                 explains the planned enhancements across the three
                 capstone categories.
             </p>
+
             <div style="width: 100%; aspect-ratio: 16/9; margin: 20px 0;">
-    <iframe
-        src="https://www.youtube.com/embed/HunwQLONTDA"
-        title="CS 499 Capstone Code Review"
-        style="width: 100%; height: 100%; border: 0; border-radius: 8px;"
-        loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-    </iframe>
-</div>
-<p class="subtitle">Video duration: 25 minutes, 51 seconds</p>
-<div class="links">
-    <a class="button" href="https://youtu.be/HunwQLONTDA" target="_blank" rel="noopener noreferrer">
-        Watch on YouTube
-    </a>
-</div>
+                <iframe
+                    src="https://www.youtube.com/embed/HunwQLONTDA"
+                    title="CS 499 Capstone Code Review"
+                    style="width: 100%; height: 100%; border: 0; border-radius: 8px;"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="subtitle">Video duration: 25 minutes, 51 seconds</p>
+
+            <div class="links">
+                <a class="button" href="https://youtu.be/HunwQLONTDA" target="_blank" rel="noopener noreferrer">
+                    Watch on YouTube
+                </a>
+            </div>
         </section>
 
         <section id="original">
@@ -235,12 +241,14 @@
                 October 2026 using Java and SQLite. It provided the
                 foundation for all three capstone enhancements.
             </p>
+
             <ul>
                 <li>User account creation and login</li>
                 <li>Inventory item creation and management</li>
                 <li>Inventory search and stock updates</li>
                 <li>SQLite database integration</li>
             </ul>
+
             <div class="links">
                 <a class="button" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/01-original/MattWillhite_Project3_InventoryApp">View Original Source Code</a>
             </div>
@@ -254,6 +262,7 @@
                 workflows by reducing manual data entry and allowing
                 multiple inventory changes to be processed together.
             </p>
+
             <ul>
                 <li>Barcode scanning and product lookup</li>
                 <li>Batch inventory updates</li>
@@ -261,6 +270,7 @@
                 <li>Database transactions to prevent partial updates</li>
                 <li>Functional testing and troubleshooting</li>
             </ul>
+
             <div class="links">
                 <a class="button" href="artifacts/02-software-design/narrative.html">Read Enhancement Narrative</a>
                 <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/02-software-design/MattWillhite_Project3_InventoryApp">Original Code</a>
@@ -277,6 +287,7 @@
                 to calculate product usage and generate restock
                 recommendations that support purchasing decisions.
             </p>
+
             <ul>
                 <li>30-day inventory usage analysis</li>
                 <li>HashMap-based product usage tracking</li>
@@ -285,6 +296,7 @@
                 <li>Configurable supply-run intervals</li>
                 <li>Ten successful JUnit tests</li>
             </ul>
+
             <div class="links">
                 <a class="button" href="artifacts/03-algorithms/narrative.html">Read Enhancement Narrative</a>
                 <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/03-algorithms/Original_Code">Original Code</a>
@@ -295,14 +307,30 @@
 
         <section id="databases">
             <h2>Enhancement Three: Databases</h2>
+            <p class="subtitle">CS 499 Milestone Four | November 28, 2026</p>
             <p>
-                This enhancement focuses on database organization,
-                inventory transaction history, data integrity, and
-                application security.
+                This enhancement restructures the SQLite database to improve
+                data organization, inventory tracking, data integrity, and
+                application security. It also introduces transaction history
+                and user accountability.
             </p>
-            <p class="pending">
-                Database enhancement artifacts and narrative coming soon.
-            </p>
+
+            <ul>
+                <li>Normalized relational database with five interconnected tables</li>
+                <li>Foreign key relationships and database indexing</li>
+                <li>Product, supplier, brand, and barcode search capabilities</li>
+                <li>Transaction history with user, date, and transaction type filtering</li>
+                <li>Salted PBKDF2 password hashing using HMAC-SHA256</li>
+                <li>Session management and authenticated activity access</li>
+                <li>Database migrations and transaction rollback protection</li>
+            </ul>
+
+            <div class="links">
+                <a class="button" href="artifacts/04-databases/narrative.html">Read Enhancement Narrative</a>
+                <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/04-databases/Original_Code">Original Code</a>
+                <a class="button secondary" href="https://github.com/WillhiteM/WillhiteM.github.io/tree/main/artifacts/04-databases/Enhanced_Code">Enhanced Code</a>
+                <a class="button secondary" href="artifacts/04-databases/Databases-Narrative.docx" download>Download Narrative</a>
+            </div>
         </section>
 
     </main>
@@ -319,4 +347,3 @@
 
 </body>
 </html>
-
